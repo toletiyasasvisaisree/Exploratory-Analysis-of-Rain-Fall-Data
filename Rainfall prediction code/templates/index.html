@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rainfall Prediction</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #74ebd5, #ACB6E5);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 400px;
+            margin: 50px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        h2 {
+            text-align: center;
+            color: #555;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 20px;
+            background: #28a745;
+            color: white;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #218838;
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .header h1 {
+            margin: 0;
+        }
+
+        .description {
+            width: 80%;
+            margin: auto;
+            color: white;
+            text-align: center;
+            padding-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>Rainfall Prediction System</h1>
+</div>
+
+<div class="description">
+    <p>This project helps predict rainfall using machine learning to support agriculture, irrigation planning, and risk analysis.</p>
+</div>
+
+<div class="container">
+
+<h2>Enter Details</h2>
+
+<form action="/predict" method="post">
+
+    <label>MinTemp</label>
+    <input type="number" step="any" name="f1" required>
+
+    <label>MaxTemp</label>
+    <input type="number" step="any" name="f2" required>
+
+    <label>Rainfall</label>
+    <input type="number" step="any" name="f3" required>
+
+    <label>Humidity9am</label>
+    <input type="number" step="any" name="f4" required>
+
+    <label>Humidity3pm</label>
+    <input type="number" step="any" name="f5" required>
+
+    <label>Pressure9am</label>
+    <input type="number" step="any" name="f6" required>
+
+    <label>Pressure3pm</label>
+    <input type="number" step="any" name="f7" required>
+
+    <label>Temp9am</label>
+    <input type="number" step="any" name="f8" required>
+
+    <label>Temp3pm</label>
+    <input type="number" step="any" name="f9" required>
+
+    <label>RainToday (0 = No, 1 = Yes)</label>
+    <input type="number" name="f10" min="0" max="1" required>
+
+    <button type="submit">Predict</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
